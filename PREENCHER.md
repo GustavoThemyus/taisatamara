@@ -76,10 +76,10 @@ dela, por serem orientações de saúde.
 
 ## Logo
 
-O logo (as duas folhas) foi copiado em SVG do site de referência e fica como um
-`<symbol id="folhas">` no começo do `index.html`. Se a Taisa tiver o arquivo
-original do logo, vale trocar esse símbolo por ele. O favicon
-(`public/favicon.svg`) usa as mesmas folhas.
+A logo oficial veio do arquivo em PDF (CorelDRAW) e foi convertida para SVG:
+`public/imagens/logo-topo.svg` (cabeçalho, em cores claras para o fundo escuro),
+`public/imagens/logo-completa.svg` (rodapé, cores originais) e
+`public/favicon.svg` (símbolo).
 
 ## Como rodar o site
 
